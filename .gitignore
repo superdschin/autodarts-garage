@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+
+# Secrets and local configuration
+*.env
+*.secret
+secrets/
+config.local/
+mqtt.conf
+cloud.conf
+cloud_tokens.json
+*_tokens.json
+
+# Logs and runtime data
+*.log
+logs/
+*.jsonl
+*.dump
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
