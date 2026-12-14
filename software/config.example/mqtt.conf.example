@@ -1,0 +1,6 @@
+# Example only. Replace values locally; do not commit real credentials.
+MQTT_HOST=127.0.0.1
+MQTT_PORT=1883
+MQTT_USER=your_mqtt_username
+MQTT_PASSWORD=replace_with_local_password
+MQTT_BASE_TOPIC=autodarts/device
