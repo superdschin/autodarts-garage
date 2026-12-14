@@ -1,8 +1,12 @@
 # Autodarts Garage
 
-Ein Open-Source-Projekt zur Verbindung eines Autodarts-Dartboard-Setups mit MQTT, WLED und Home Assistant.
+Ein Open-Source-Projekt in Entwicklung zur Verbindung eines Autodarts-Dartboard-Setups mit MQTT, WLED und Home Assistant.
 
 Ziel ist es, einen praxisnahen und modularen Aufbau zu dokumentieren: Autodarts überwachen, lokale und Cloud-Ereignisse verarbeiten, die Beleuchtung des Boards steuern und relevante Spieldaten im Smart Home bereitstellen.
+
+> [!WARNING]
+> **In Entwicklung – noch nicht für Installation oder produktiven Einsatz geeignet.**
+> Dieses Repository befindet sich in einer frühen Entwicklungsphase. Software, Konfiguration, Dokumentation und Installation sind noch nicht vollständig und können sich jederzeit ändern. Es gibt derzeit keine stabile Version. Bitte noch nicht installieren und nicht für einen zuverlässig laufenden Dartboard-Aufbau einsetzen.
 
 ## Projektumfang
 
@@ -11,9 +15,8 @@ Ziel ist es, einen praxisnahen und modularen Aufbau zu dokumentieren: Autodarts 
 - MQTT-Statusmeldungen, Ereignisse und Telemetrie
 - Steuerung der WLED-Beleuchtung
 - Home-Assistant-Integration und Beispiele
+- Geplante Weboberfläche zur Eingabe der individuellen Einstellungen
 - Dokumentation zu Hardware, Verdrahtung, Installation und Fehlersuche
-
-Dieses Projekt ist ein Community-Projekt und kein offizielles Autodarts-Projekt.
 
 ## Dokumentation
 
@@ -22,11 +25,15 @@ Dieses Projekt ist ein Community-Projekt und kein offizielles Autodarts-Projekt.
 
 ## Projektstatus
 
-Das Repository wird gerade aufgebaut. Dokumentation und Beispiele werden schrittweise ergänzt. Konfigurationsbeispiele enthalten ausschließlich Platzhalter. Zugangstokens, Passwörter, private Board-Kennungen und echte Spieldaten gehören nicht ins öffentliche Repository.
+Das Projekt befindet sich aktiv in Entwicklung. Als Nächstes soll eine portable Konfiguration und eine einfache Weboberfläche entstehen. Darüber sollen Nutzer ihre eigenen MQTT-Broker-Daten, Netzwerkadressen, Autodarts-Cloud-Einstellungen und WLED-Geräte eintragen können.
+
+Die vorhandenen funktionierenden Skripte werden noch weiterentwickelt und für unterschiedliche Installationen angepasst. Sie sind **noch keine fertige, allgemein nutzbare Veröffentlichung**. Konfigurationsverwaltung, Installation, Fehlerbehandlung, Dokumentation und Datenschutzprüfung müssen noch vervollständigt werden.
+
+Es gibt noch keine stabile Version und keine unterstützte Installationsanleitung. Eine erste nutzbare Veröffentlichung wird ausdrücklich bekannt gegeben, sobald sie bereit ist.
 
 ## Datenschutz und Sicherheit
 
-Bitte keine Zugangsdaten, Token-Dateien, MQTT-Zugangsdaten, persönlichen Spielprotokolle, Spielerdaten, privaten IP-Adressen oder eindeutig zuordenbaren Board-Daten veröffentlichen. Vor Beiträgen bitte [CONTRIBUTING.md](CONTRIBUTING.md) lesen.
+Bitte keine Zugangsdaten, Token-Dateien, MQTT-Zugangsdaten, persönlichen Spielprotokolle, Spielerdaten, privaten IP-Adressen oder eindeutig zuordenbaren Board-Daten veröffentlichen. Beispiele dürfen nur Platzhalter und erfundene Daten enthalten. Vor Beiträgen bitte [CONTRIBUTING.md](CONTRIBUTING.md) lesen.
 
 ## Lizenz
 
