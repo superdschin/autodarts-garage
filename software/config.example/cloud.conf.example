@@ -1,0 +1,3 @@
+# Example only. Keep tokens and real account/board identifiers out of Git.
+CLIENT_ID=replace_with_supported_client_id
+BOARD_ID=replace_with_your_board_id
